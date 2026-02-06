@@ -1,0 +1,99 @@
+Time Limit: 2.5 sec / Memory Limit: 1024 MiB
+Score: 550 points
+
+Problem Statement
+
+In the nation of AtCoder, there are N cities numbered 1 to N, and M roads numbered 1 to M.
+Road i connects cities Ai and Bi bidirectionally and has a length of Ci.
+
+You are given Q queries to process in order. The queries are of the following two types.
+
+1 i:
+Road i becomes closed.
+
+2 x y:
+Print the shortest distance from city x to city y, using only roads that are not closed.
+If city y cannot be reached from city x, print -1 instead.
+
+It is guaranteed that each test case contains at most 300 queries of the first type.
+
+Constraints
+
+2 ≤ N ≤ 300
+0 ≤ M ≤ N(N−1)/2
+1 ≤ Ai < Bi ≤ N
+All pairs (Ai, Bi) are distinct.
+1 ≤ Ci ≤ 10^9
+1 ≤ Q ≤ 2×10^5
+
+In the queries of the first type:
+1 ≤ i ≤ M
+The road given is not already closed at that time.
+
+In the queries of the second type:
+1 ≤ x < y ≤ N
+
+All input values are integers.
+
+Input
+
+N M Q
+A1 B1 C1
+⋮
+AM BM CM
+query1
+⋮
+queryQ
+
+Each query is one of the following formats:
+1 i
+2 x y
+
+Output
+
+Process the queries in order.
+For each query of type 2, output the answer on its own line.
+
+Sample Input 1
+
+3 3 5
+1 2 5
+1 3 10
+2 3 6
+2 1 3
+1 2
+2 1 3
+1 1
+2 1 3
+
+Sample Output 1
+
+10
+11
+-1
+
+Sample Input 2
+
+4 6 6
+2 3 1
+2 4 1
+3 4 1
+1 2 1
+1 3 1
+1 4 1
+1 4
+1 5
+1 6
+2 1 2
+2 1 3
+2 1 4
+
+Sample Output 2
+
+-1
+-1
+-1
+
+
+
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
